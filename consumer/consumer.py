@@ -2,6 +2,8 @@ import json
 from confluent_kafka import Consumer
 
 
+import utils.transport
+import utils.session
 KAFKA_CONFIG = {
     "bootstrap.servers": "localhost:9092",
     "group.id": "order-consumer-group",
